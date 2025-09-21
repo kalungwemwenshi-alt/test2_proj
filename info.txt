@@ -3,3 +3,5 @@ For writing options: write to global onfig file rather than the repository .git/
 For reading options: read only from globitconfig and from $XDG_CONFIG_HOME/git/config rather than from all available files.
 
 See also FILES.
+
+adress damwa north
